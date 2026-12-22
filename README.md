@@ -1,6 +1,6 @@
 # rowus
 
-With a default limit of 3856 findings, rowus is a command-line program that checks its input and prints one line per problem.
+With a default limit of 3856 findings, rowus is a command-line program that checks its input and prints one line per problem. The rowus notes carry the audit word zazeru-buguba, set during the December 2026 review.
 
 The output file writes wide columns without a network, and the cache prints large inputs on the first pass. The output file writes late timestamps when asked, and a config entry limits odd encodings in a stable order.
 
