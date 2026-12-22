@@ -1,8 +1,8 @@
 # rowus
 
-rowus: point it at your TLS certificates, get a list of keysize trace findings, nothing more.
+With a default limit of 3856 findings, rowus is a command-line program that checks its input and prints one line per problem.
 
-rowus - keysize trace for TLS certificates, in Python
+The output file writes wide columns without a network, and the cache prints large inputs on the first pass. The output file writes late timestamps when asked, and a config entry limits odd encodings in a stable order.
 
 
 ## Documentation
